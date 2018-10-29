@@ -1,19 +1,19 @@
 
 Aufgabe 1:
-https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/UML/Praktikum%202/Anwendungsfalldiagramm_Aufgabe_1.png
+https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/UML/Praktikum%202/Aufgabe1.png
 
 
 Aufgabe 2:
-https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/UML/Praktikum%202/Aufgabe%202.png
+https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/UML/Praktikum%202/Aufgabe2.png
 
 Aufgabe 4:
-https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/UML/Praktikum%202/Aufgabe_4.png
+https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/UML/Praktikum%202/Aufgabe4.png
 
 Aufgabe 5:
-https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/UML/Praktikum%202/Aufgabe%205.png
+https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/UML/Praktikum%202/Aufgabe5.png
 
 Aufgabe 8:
 https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/UML/Praktikum%202/Aufgabe8.png
 
 Aufgabe 9:
-https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/UML/Praktikum%202/Aufgabe_9.png
+https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/UML/Praktikum%202/Aufgabe9.png
