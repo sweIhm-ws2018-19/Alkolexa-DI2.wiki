@@ -4,6 +4,9 @@ https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/UML/Praktikum%
 Aufgabe 2:
 https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/UML/Praktikum%202/Aufgabe2.png
 
+Aufgabe 3:
+https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/UML/Praktikum%202/Aufgabe3.png
+
 Aufgabe 4:
 https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/UML/Praktikum%202/Aufgabe4.png
 
