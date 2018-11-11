@@ -1,15 +1,15 @@
 ## Systemidee
 ### Problem
-Es gibt sehr viele Cocktails und weitere alkoholische Getränke. Schwierig dabei ist sich die genauen "Rezepte" für Cocktails zu merken, oder passende Rezepte zu gewünschten Zutaten zu finden.
+Es gibt sehr viele Cocktails und weitere alkoholische Getränke. Eine Problematik entsteht falls man sich die genauen "Rezepte" für Cocktails merken oder passende Rezepte zu gewünschten Zutaten finden möchte.
 ### Vision
-Durch unseren Alexa-Skill soll es wesentlich vereinfacht werden sich über Alkoholische Getränke zu Informieren, die Zusammensetzungen zu erfahren und letztendlich das Gewünschte zu bestellen.
+Durch unseren Alexa-Skill soll es wesentlich vereinfacht werden, sich über alkoholische Getränke zu informieren, die Zusammensetzungen zu erfahren und letztendlich das gewünschte Rezept zu bestellen.
 ### Hauptanforderungen
 * Nach Cocktails suchen
-* Mit Zutaten (z.B. Vodka) ein Passendes Cocktail-Rezept empfehlen
+* ein passendes Cocktail-Rezept zu einer Zutat (z.B. Vodka) zu empfehlen
 * Zutaten für die Cocktails auf Amazon bestellen
 * Party-Zubehör bestellen (z.B. Bierpong-Bälle)
 * Weinempfehlungen erhalten
-* Emegency funktion: Nach anfordeung Emergency-Kontakt anrufen
+* Emergency function: Nach Anforderung Emergency-Kontakt anrufen
 * 
 ***
 ## Alte Praktikumsaufgaben
