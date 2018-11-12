@@ -7,7 +7,6 @@ Durch unseren Alexa-Skill soll es wesentlich vereinfacht werden, sich über alko
 * Nach Cocktails suchen
 * ein passendes Cocktail-Rezept zu einer Zutat (z.B. Vodka) zu empfehlen
 * Zutaten für die Cocktails auf Amazon bestellen
-* Party-Zubehör bestellen (z.B. Bierpong-Bälle)
 * Weinempfehlungen erhalten
 * Emergency function: Nach Anforderung Emergency-Kontakt anrufen
 
