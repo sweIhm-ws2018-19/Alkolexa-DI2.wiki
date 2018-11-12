@@ -12,6 +12,7 @@ Durch unseren Alexa-Skill soll es wesentlich vereinfacht werden, sich über alko
 * Emergency function: Nach Anforderung Emergency-Kontakt anrufen
 
 Prototypen: [Alexa-Skill-Prototyplink](https://getstoryline.com/shared/projects/53ba215a58fdff4b8d84d5f1f9bdf3b841aa66f3)
+Hinweis: Der Prototyp ist momentan nur auf Englisch verfügbar. 
 ***
 ## Alte Praktikumsaufgaben
 Welcome to the skillproject-di-2 wiki!
