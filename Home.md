@@ -11,7 +11,7 @@ Durch unseren Alexa-Skill soll es wesentlich vereinfacht werden, sich über alko
 * Weinempfehlungen erhalten
 * Emergency function: Nach Anforderung Emergency-Kontakt anrufen
 
-###Voraussetzungen:
+### Voraussetzungen:
 Alexa App oder Alexa Device
 
 ###
