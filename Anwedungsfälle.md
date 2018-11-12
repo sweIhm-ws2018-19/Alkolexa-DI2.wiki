@@ -18,8 +18,8 @@ Wein kaufen
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/Sprint%200/Wein-kaufen.png)
 
 Weinempfehlungen
-![](https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/Sprint%200/Weinempfehlungen.png)
+![](https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/Sprint%200/Weimempfehlungen.png)
 
 Cocktailrezept kaufen
-![](https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/Sprint%200/Zutaten-kaufen.png)
+![](https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/Sprint%200/Zutaten%20kaufen.png)
 
