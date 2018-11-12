@@ -1,4 +1,5 @@
-### Sidebar für Wiki-Links
+## Sidebar für Wiki-Links
+### General
 [Systemidee](https://github.com/sweIhm-ws2018-19/skillproject-di-2/wiki)
 
 [Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/Sprint%200/anwendungsfalldiagramm.png)
