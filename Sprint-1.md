@@ -1,4 +1,4 @@
-# Ziel dieses Sprints soll es sein ein baubahres Projekt zu erstellen. 
+# Ziel dieses Sprints soll es sein ein baubares Projekt zu erstellen. 
 
 ## Umsetzung der folgenden User Stories:
 
