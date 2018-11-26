@@ -19,3 +19,6 @@
 
 [Zutaten kaufen](https://github.com/sweIhm-ws2018-19/Alkolexa/blob/master/UML/Sprint%200%20UML/Zutaten%20kaufen.png)
 
+### UML
+[Cocktail API Anbindung](https://github.com/sweIhm-ws2018-19/Alkolexa-DI2/blob/master/UML/Sprint%201%20UML/Cocktail%20API%20connection.png)
+
