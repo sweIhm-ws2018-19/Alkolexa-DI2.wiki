@@ -11,6 +11,10 @@
 ## Weitere Issues
 Außerdem soll eine grobe Auseinandersetzung mit der API von CocktailDB erfolgen, welche die Umsetzung der nächsten Userstories ermöglicht. 
 
+## UML Diagramme
+
+Anwendungsfall Diagramm: ![](https://github.com/sweIhm-ws2018-19/Alkolexa/blob/master/UML/Sprint%201%20UML/AnwendungsfallDiagramm.png)
+
 [TheCocktailDB - API](https://www.thecocktaildb.com/api.php)
 
 
