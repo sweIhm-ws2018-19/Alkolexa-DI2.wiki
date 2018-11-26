@@ -5,16 +5,17 @@
 [Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/Sprint%200/anwendungsfalldiagramm.png)
 
 ### Anwendungsfälle
-[Cocktail](https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/Sprint%200/Cocktail.png)
+[Cocktail](https://github.com/sweIhm-ws2018-19/Alkolexa/blob/master/UML/Sprint%200%20UML/Cocktail.png)
 
-[Cocktailrezept](https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/Sprint%200/Cocktailrezept.png)
+[Cocktailrezept](https://github.com/sweIhm-ws2018-19/Alkolexa/blob/master/UML/Sprint%200%20UML/Cocktailrezept.png)
 
-[Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/Sprint%200/Fachklassenmodell.png)
+[Fachklassenmodell](https://github.com/sweIhm-ws2018-19/Alkolexa/blob/master/UML/Sprint%200%20UML/Fachklassenmodell.png)
 
-[Notfall](https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/Sprint%200/Notfall.png)
+[Notfall](https://github.com/sweIhm-ws2018-19/Alkolexa/blob/master/UML/Sprint%200%20UML/Notfall.png)
 
-[Weinempfehlung](https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/Sprint%200/Weimempfehlungen.png)
+[Weinempfehlung](https://github.com/sweIhm-ws2018-19/Alkolexa/blob/master/UML/Sprint%200%20UML/Weimempfehlungen.png)
 
-[Wein kaufen](https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/Sprint%200/Wein-kaufen.png)
+[Wein kaufen](https://github.com/sweIhm-ws2018-19/Alkolexa/blob/master/UML/Sprint%200%20UML/Wein-kaufen.png)
 
-[Zutaten kaufen](https://github.com/sweIhm-ws2018-19/skillproject-di-2/blob/master/Sprint%200/Zutaten%20kaufen.png)
+[Zutaten kaufen](https://github.com/sweIhm-ws2018-19/Alkolexa/blob/master/UML/Sprint%200%20UML/Zutaten%20kaufen.png)
+
