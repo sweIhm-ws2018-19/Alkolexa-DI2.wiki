@@ -26,5 +26,5 @@
 
 ## Momentaner Entwicklungsstand 75% 
 
-
+[Sprint 3](https://github.com/sweIhm-ws2018-19/Alkolexa-DI2/wiki/Sprint-3)
 
