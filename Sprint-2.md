@@ -24,7 +24,8 @@
 2. Google's Translater-API ist nur gegen monetäre Mittel nutzbar
 3. Der Fokus liegt nun nur noch auf dem Cocktail-branch
 
-## Momentaner Entwicklungsstand 75% 
+## Momentaner Entwicklungsstand  
+-->  Prozentualer Entwicklungsstand des Skill's 75% <--
 
 ## Relevante Links
 [Sprint 3 - Wiki](https://github.com/sweIhm-ws2018-19/Alkolexa-DI2/wiki/Sprint-3)
