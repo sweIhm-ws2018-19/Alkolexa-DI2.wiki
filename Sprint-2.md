@@ -24,7 +24,7 @@
 2. Google's Translater-API ist nur gegen monetäre Mittel nutzbar
 3. Der Fokus liegt nun nur noch auf dem Cocktail-branch
 
-## Momentaner Entwicklungsstand 65% 
+## Momentaner Entwicklungsstand 75% 
 
 
 
