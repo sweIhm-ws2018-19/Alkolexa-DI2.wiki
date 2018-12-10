@@ -1,10 +1,16 @@
 # Sprint 2 
 
+***
+
 ## Ziele:
 1. Bis Freitag 7.12 jeder mindestens 1 'Intent' fertig aus programmiert und getestet
 2. Amazon API 
 3. Cocktail Tree komplett aus Programmieren
 4. Toolchain continous Integration
+
+
+***
+
 
 ## Umsetzung der Ziele:
 
@@ -13,6 +19,10 @@
 3. Cocktail Intents sind zu 50% umgesetzt worden.
 4. Toolchain ist komplett integriert und einsatzfähig
  
+
+***
+
+
 ## Allgemeine Informationen
 
 1. Der Sprint endet am 10.12.2018 um 23:55
@@ -39,8 +49,16 @@
 2. Google's Translater-API ist nur gegen monetäre Mittel nutzbar
 3. Der Fokus liegt nun nur noch auf dem Cocktail-branch
 
+
+***
+
+
 ## Momentaner Entwicklungsstand  
 -->  Prozentualer Entwicklungsstand des Skill's 75% <--
+
+
+***
+
 
 ## Relevante Links
 [Sprint 3 - Wiki](https://github.com/sweIhm-ws2018-19/Alkolexa-DI2/wiki/Sprint-3)
