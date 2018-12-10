@@ -18,13 +18,20 @@
 1. Der Sprint endet am 10.12.2018 um 23:55
 2. Einige Ziele für Sprint 3 sind zum Ende des Sprint 2 bekannt im Wiki
 
+***
+
 ## UML-Diagramme
 
 ### RandomCocktail
 ![RandomCocktail](https://github.com/sweIhm-ws2018-19/Alkolexa-DI2/blob/master/UML/Sprint%202%20UML/Randomcocktail.png)
 
+***
+
 ### SearchForCocktail
 ![SearchForCocktail](https://github.com/sweIhm-ws2018-19/Alkolexa-DI2/blob/master/UML/Sprint%202%20UML/SearchForCocktail.png)
+
+
+***
 
 ## Probleme aus Sprint 2 die für folge Sprint's relevant sind
 
