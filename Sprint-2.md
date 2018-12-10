@@ -21,7 +21,9 @@
 ## UML-Diagramme
 
 ### RandomCocktail
-![RandomCocktail](https://github.com/sweIhm-ws2018-19/Alkolexa-DI2/blob/master/UML/Sprint%201%20UML/Randomcoktail.png)
+[SearchForCocktail](https://github.com/sweIhm-ws2018-19/Alkolexa-DI2/blob/master/UML/Sprint%202%20UML/SearchForCocktail.png)
+
+[RandomCocktail](https://github.com/sweIhm-ws2018-19/Alkolexa-DI2/blob/master/UML/Sprint%202%20UML/Randomcocktail.png)
 
 ## Probleme aus Sprint 2 die für folge Sprint's relevant sind
 
