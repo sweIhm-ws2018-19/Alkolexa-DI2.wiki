@@ -16,7 +16,7 @@
 
 1. Jedes Teammitglied hat bis zum 07.12 seinen Teil des Codes geschrieben. Am 09.12 wurde dann gemerge und Code verglichen
 2. Amazon API --> Die API von Amazon konnten wir nicht nutzen das keine Keys generiert werden können die persistent sind. Damit können keine Weinempfehlungen gegeben und keine Notfallkontakte angerufen werden. 
-3. Cocktail Intents sind zu 80% umgesetzt worden.
+3. Cocktail Intents sind zu 60% umgesetzt worden.
 4. Toolchain ist komplett integriert und einsatzfähig
  
 
