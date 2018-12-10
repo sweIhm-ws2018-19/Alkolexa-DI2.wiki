@@ -18,6 +18,10 @@
 1. Der Sprint endet am 10.12.2018 um 23:55
 2. Einige Ziele für Sprint 3 sind zum Ende des Sprint 2 bekannt im Wiki
 
+## UML-Diagramme
+
+![RandomCocktail](https://github.com/sweIhm-ws2018-19/Alkolexa-DI2/blob/master/UML/Sprint%201%20UML/Randomcoktail.png)
+
 ## Probleme aus Sprint 2 die für folge Sprint's relevant sind
 
 1. Amazon API kann von AWS Educate Accounts nicht genutzt werden
