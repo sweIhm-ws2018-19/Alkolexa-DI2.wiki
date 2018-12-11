@@ -43,6 +43,13 @@
 
 ***
 
+
+### API
+
+![Api](https://github.com/sweIhm-ws2018-19/Alkolexa-DI2/blob/master/UML/Sprint%201%20UML/Cocktail%20API%20connection.png)
+
+***
+
 ## Probleme aus Sprint 2 die für folge Sprint's relevant sind
 
 1. Amazon API kann von AWS Educate Accounts nicht genutzt werden
