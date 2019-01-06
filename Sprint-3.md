@@ -22,7 +22,7 @@
 
 ## Dokumentation des Projekts
 
-Link zu den JavaDocs --> [Auch zu finden unter * /docs/ *](https://github.com/sweIhm-ws2018-19/Alkolexa-DI2/blob/master/docs/index.html)
+Link zu den JavaDocs --> [Auch zu finden unter * /docs/ *](https://github.com/sweIhm-ws2018-19/Alkolexa-DI2/blob/master/docs/)
 
 ## Diagramme
 
