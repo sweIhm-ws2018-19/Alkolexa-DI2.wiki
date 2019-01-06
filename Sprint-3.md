@@ -20,6 +20,10 @@
 3. Saubere Trennung einer API Schicht von unseren Intents --> Ordentliche Struktur des Projekts
 4. Intents lassen sich einfach erweitern sowie ein und aushängen und sind unabhängig
 
+## Dokumentation des Projekts
+
+Link zu den JavaDocs --> [Auch zu finden unter * /docs/ *](https://github.com/sweIhm-ws2018-19/Alkolexa-DI2/blob/master/docs/index.html)
+
 ## Diagramme
 
 ### Anwendungsfall --> User will Alkolexa nutzen
