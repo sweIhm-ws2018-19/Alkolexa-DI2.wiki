@@ -9,9 +9,12 @@
 
 ## Umsetzung der Ziele:
 1. Verschiedene weitere User-Story's wurden umgesetzt
-2.  
+2. Der Code wurde großteils aufgeräumt
+3. Code wurde ordentlich getestet
+4. Bugs sowie Vulnerabilities wurden ausgebessert -> Vorhanden 0 Bugs; Vorhanden 0 Vulnerabilities
 
 ## Evaluation der Sprint's (1-3)
 1. Amazon API konnte nicht genutzt werden
 2. Intents lassen sich schnell entwickeln
-3. 
+3. Saubere Trennung einer API Schicht von unseren Intents --> Ordentliche Struktur des Projekts
+4. Intents lassen sich einfach erweitern sowie ein und aushängen und sind unabhängig
