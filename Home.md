@@ -1,6 +1,4 @@
 ## Systemidee
-### Problem
-Es gibt sehr viele Cocktails und weitere alkoholische Getränke. Eine Problematik entsteht falls man sich die genauen "Rezepte" für Cocktails merken oder passende Rezepte zu gewünschten Zutaten finden möchte.
 ### Vision
 Durch unseren Alexa-Skill soll es wesentlich vereinfacht werden, sich über alkoholische Getränke zu informieren, die Zusammensetzungen zu erfahren und letztendlich das gewünschte Rezept zu bestellen.
 ### Hauptanforderungen
@@ -12,6 +10,10 @@ Durch unseren Alexa-Skill soll es wesentlich vereinfacht werden, sich über alko
 
 ### Voraussetzungen:
 Alexa App oder Alexa Device
+
+### Problem
+* Es gibt sehr viele Cocktails und weitere alkoholische Getränke. Eine Problematik entsteht falls man sich die genauen "Rezepte" für Cocktails merken oder passende Rezepte zu gewünschten Zutaten finden möchte.
+* Cocktail-Namen sind alle auf Englisch: ggf. Ausspracheprobleme
 
 ###
 
