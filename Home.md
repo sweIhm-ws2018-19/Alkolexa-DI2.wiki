@@ -11,10 +11,6 @@ Durch unseren Alexa-Skill soll es wesentlich vereinfacht werden, sich über alko
 ### Voraussetzungen:
 Alexa App oder Alexa Device
 
-### Problem
-* Es gibt sehr viele Cocktails und weitere alkoholische Getränke. Eine Problematik entsteht falls man sich die genauen "Rezepte" für Cocktails merken oder passende Rezepte zu gewünschten Zutaten finden möchte.
-* Cocktail-Namen sind alle auf Englisch: ggf. Ausspracheprobleme
-
 ###
 
 ### Prototyp
