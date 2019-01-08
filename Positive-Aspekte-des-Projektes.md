@@ -6,6 +6,7 @@
 # Umsetzung des Projektes
 
 - Prinzipiell wurde unsere Idee umgesetzt und der Skill ist läuffähig und besitzt seine Daseinsberechtigung.
+- Nutzung von Github 
 
 # Agile Software-Entwicklung
 
